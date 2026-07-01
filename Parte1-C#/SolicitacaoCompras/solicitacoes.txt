@@ -1,0 +1,6 @@
+João Silva;Notebook Dell;3;Alta
+Maria Souza;Cadeira de Escritório;10;Media
+Carlos Pereira;Monitor 24 Polegadas;5;Alta
+Ana Lima;Papel A4;20;Baixa
+Pedro Santos;Cabo HDMI;15;Baixa
+Fernanda Costa;Impressora Laser;2;Media

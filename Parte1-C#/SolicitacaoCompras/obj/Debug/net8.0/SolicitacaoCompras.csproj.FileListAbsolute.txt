@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\bin\Debug\net8.0\SolicitacaoCompras.exe
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\bin\Debug\net8.0\SolicitacaoCompras.deps.json
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\bin\Debug\net8.0\SolicitacaoCompras.runtimeconfig.json
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\bin\Debug\net8.0\SolicitacaoCompras.dll
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\bin\Debug\net8.0\SolicitacaoCompras.pdb
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.AssemblyInfo.cs
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.dll
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\refint\SolicitacaoCompras.dll
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.pdb
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\SolicitacaoCompras.genruntimeconfig.cache
+C:\Users\User\OneDrive\Área de Trabalho\teste\Parte1-CSharp\SolicitacaoCompras\obj\Debug\net8.0\ref\SolicitacaoCompras.dll

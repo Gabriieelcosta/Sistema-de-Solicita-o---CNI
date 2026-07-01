@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Solicitação de Serviços Internos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Solicitação de Serviço Interno</h1>
+
+    <form id="formSolicitacao" novalidate>
+      <div class="campo">
+        <label for="nomeSolicitante">Nome do solicitante</label>
+        <input type="text" id="nomeSolicitante" name="nomeSolicitante">
+      </div>
+
+      <div class="campo">
+        <label for="tipoServico">Tipo de serviço</label>
+        <select id="tipoServico" name="tipoServico">
+          <option value="">Selecione...</option>
+          <option value="Manutenção">Manutenção</option>
+          <option value="TI">TI</option>
+          <option value="Limpeza">Limpeza</option>
+          <option value="Recursos Humanos">Recursos Humanos</option>
+          <option value="Outro">Outro</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="descricaoServico">Descrição do serviço</label>
+        <textarea id="descricaoServico" name="descricaoServico" rows="4"></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="setorSolicitante">Setor solicitante</label>
+        <input type="text" id="setorSolicitante" name="setorSolicitante">
+      </div>
+
+      <p id="mensagemErro" class="erro" hidden></p>
+
+      <button type="submit" id="btnEnviar">Enviar</button>
+    </form>
+
+    <section id="resumo" class="resumo" hidden>
+      <h2>Resumo da Solicitação</h2>
+      <ul id="listaResumo"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
